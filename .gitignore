@@ -195,3 +195,9 @@ cython_debug/
 
 # VS Code
 .vscode/
+
+# Terraform local state / secrets — never commit
+infrastructure/mlflow/mlflow-key
+*.tfstate
+*.tfstate.*
+infrastructure/mlflow/.terraform/

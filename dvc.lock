@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  data_ingestion:
+    cmd: uv run python churn_prediction/load.py
+    deps:
+    - path: churn_prediction/load.py
+      hash: md5
+      md5: 3ae99edb25270502a670cb466127106a
+      size: 754
+    - path: helpercode/data_ingestion.py
+      hash: md5
+      md5: 9fdbf46541bcb23f0f09a49e4929d213
+      size: 20830
+    outs:
+    - path: data/raw/WA_Fn-UseC_-Telco-Customer-.csv
+      hash: md5
+      md5: 8cac3095fcf1fdc5d276164ba877e721
+      size: 971241

@@ -1,0 +1,8 @@
+stages:
+  data_ingestion:
+    cmd: uv run python churn_prediction/load.py
+    deps:
+    - churn_prediction/load.py
+    - helpercode/data_ingestion.py
+    outs:
+    - data/raw/WA_Fn-UseC_-Telco-Customer-.csv

@@ -17,19 +17,21 @@ classifiers = [
 ]
 dependencies = [
     "loguru",
-  "matplotlib",
+    "matplotlib",
     "mkdocs",
-  "numpy",
-  "pandas",
+    "numpy",
+    "pandas",
     "pip",
     "pytest",
     "python-dotenv",
-  "scipy",
-  "seaborn",
-  "statsmodels",
+    "scipy",
+    "seaborn",
+    "statsmodels",
     "ruff",
     "tqdm",
     "typer",
+    "boto3>=1.45.9",
+    "dvc[s3]>=2.1.0",
 ]
 requires-python = "~=3.10.0"
 
