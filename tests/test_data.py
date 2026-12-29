@@ -1,5 +1,5 @@
-import pytest
+import importlib
 
 
-def test_code_is_tested():
-    assert False
+def test_package_imports():
+    assert importlib.import_module("churn_prediction")
