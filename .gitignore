@@ -1,5 +1,8 @@
-# Data
-/data/
+# Data (keep DVC pointer files tracked)
+/data/**
+!/data/**/
+!/data/**/*.dvc
+!/data/**/.gitignore
 
 # Mac OS-specific storage files
 .DS_Store
@@ -188,4 +191,7 @@ cython_debug/
 .ruff_cache/
 
 # PyPI configuration file
-.pypirc.vscode/
+.pypirc
+
+# VS Code
+.vscode/
