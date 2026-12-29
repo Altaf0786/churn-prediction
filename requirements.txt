@@ -1,0 +1,29 @@
+# Project dependencies (from pyproject.toml)
+# No lower bound: boto3>=1.45.9 conflicts with dvc[s3]
+boto3
+dvc[s3]>=2.1.0
+loguru
+matplotlib
+mkdocs
+numpy
+pandas
+pip
+pytest
+python-dotenv
+ruff
+scipy
+seaborn
+statsmodels
+tqdm
+typer
+
+# Imported by helpercode/
+category_encoders
+catboost
+lightgbm
+missingno
+scikit-learn
+xgboost
+
+# Running the notebooks
+ipykernel
